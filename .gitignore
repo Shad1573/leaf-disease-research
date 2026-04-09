@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.env/
+
+# Dataset (DO NOT upload)
+dataset/
+*.npy
+
+# Model files
+*.pth
+
+# System files
+.DS_Store
+Thumbs.db
