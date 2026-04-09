@@ -170,6 +170,6 @@ CSE Student, BRAC University
 
 ## 📜 License
 
-This project is for academic and research purposes.
+This project is for research purposes.
 
 ---
